@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roman Byliuk / Frontend developer</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-container container">
+        <a href="/" class="logo-link">
+          <span class="logo-text"> &lt;RomB/&gt; </span>
+        </a>
+        <nav class="header-nav">
+          <ul class="nav">
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#work">Work</a></li>
+            <li><a class="nav-link" href="#testimonials">Testimonials</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <span class="header-divider" aria-hidden="true"></span>
+        <div class="header-actions">
+          <button class="button change-theme-btn" type="button">
+            <!-- icon change theme-->
+          </button>
+          <button class="button download-btn" type="button">Download CV</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section bg-primary section" id="hero">
+        <div class="hero-inner container">
+          <div class="hero-heading">
+            <div class="hero-content">
+              <h1 class="hero-title">Hi, I'm Roman 👋</h1>
+              <p class="hero-text">
+                I am an aspiring Frontend Developer focused on crafting digital
+                experiences that are clean, visually compelling, and built to
+                last. My current expertise lies in
+                <strong>HTML and CSS</strong>, which I utilize to deliver
+                responsive and accessible user interfaces.
+              </p>
+              <p class="hero-text">
+                I am actively expanding my technical horizons into JavaScript
+                and API integration.
+              </p>
+            </div>
+            <div class="hero-meta">
+              <p>Radovel, Ukraine</p>
+              <p>Available for new project</p>
+            </div>
+            <div class="hero-socials">
+              <!--Social media-->
+              <a href="#">GitHub</a>
+              <a href="#">LinkedIn</a>
+              <a href="#">Instagram</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <picture class="hero-photo">
+              <source
+                srcset="./images/me_240x280.jpg"
+                media="(max-width: 600px)"
+              />
+              <source
+                srcset="./images/me_280x320.jpg"
+                media="(min-width: 601px)"
+              />
+              <img src="./images/me_280x320.jpg" alt="My photo" />
+            </picture>
+          </div>
+        </div>
+      </section>
+      <section class="bg-secondary section" id="about">
+        <div class="about-wrapper container">
+          <div class="section__head">
+            <span class="pill">About me</span>
+          </div>
+          <div class="about-inner">
+            <div class="about-media">
+              <picture class="about-photo">
+                <source
+                  srcset="./images/me_hiking_280x360.jpg"
+                  media="(max-width: 600px)"
+                />
+                <source
+                  srcset="./images/me_hiking_400x480.jpg"
+                  media="(min-width: 601px)"
+                />
+                <img src="./images/me_hiking_400x480.jpg" alt="My photo" />
+              </picture>
+            </div>
+            <div class="about-heading">
+              <h2>Curious about me? Here you have it:</h2>
+              <div class="about-content flow flow-8">
+                <p class="about-text">
+                  I'm an <strong>Ambitious Frontend Developer</strong> and a
+                  self-driven creator who specializes in building solid
+                  foundations for digital products. My core passion is mastering
+                  the craft of interface development, with a strong focus on
+                  achieving clean, pixel-accurate layouts.
+                </p>
+                <p class="about-text">
+                  I began my coding journey in November 2025. While my current
+                  expertise is centered on the foundational structure of the
+                  web—<strong>HTML and CSS</strong>— I approach development with
+                  a strong focus on code clarity and a philosophy of
+                  <strong>learning through practical application</strong>.
+                </p>
+                <p class="about-text">
+                  I am intensely focused on rapid growth and am actively moving
+                  toward mastering JavaScript and API integration.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-primary section">
+        <div class="container">
+          <div class="section__head">
+            <span class="pill">Skills</span>
+          </div>
+          <p>The skills, tools and technologies I am really good at:</p>
+        </div>
+      </section>
+      <section class="bg-secondary section">
+        <div class="container">
+          <div class="section__head">
+            <span class="pill">Experience</span>
+          </div>
+          <p>Here is a quick summary of my most recent experiences:</p>
+        </div>
+      </section>
+      <section class="bg-primary section" id="work">
+        <div class="container">
+          <div class="section__head">
+            <span class="pill">Work</span>
+          </div>
+          <p>Some of the noteworthy projects I have built:</p>
+        </div>
+      </section>
+      <section class="bg-secondary section" id="testimonials">
+        <div class="container">
+          <div class="section__head">
+            <span class="pill">Testimonials</span>
+          </div>
+          <p>Nice things people have said about me:</p>
+        </div>
+      </section>
+      <section class="bg-primary section" id="contact">
+        <div class="contact-inner container flow flow-48">
+          <div class="contact-heading">
+            <div class="section__head">
+              <span class="pill">Get in touch</span>
+            </div>
+            <p class="contact-description">
+              What’s next? Feel free to reach out to me if you are looking for a
+              developer, have a query, or simply want to connect.
+            </p>
+          </div>
+          <div class="contact-list flow flow-16">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <a class="address-link" href="mailto:bbilykroman@gmail.com">
+                bbilykroman@gmail.com</a
+              >
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <a class="address-link" href="tel:+380964097304"
+                >+ 38 (096) 409 73 04</a
+              >
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+          </div>
+          <p>You may also find me on these platforms!</p>
+          <!--Social media-->
+        </div>
+      </section>
+    </main>
+    <footer class="bg-secondary footer">
+      <div class="footer-inner container">
+        <p>
+          © 2026 |Design by <a href="#" target="_blank">Sagar Shah</a> | Coded
+          with ❤️ by Byliuk Roman
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

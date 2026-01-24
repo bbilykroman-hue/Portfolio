@@ -1,0 +1,400 @@
+@font-face {
+  font-family: "Inter";
+  src: url("../InterVariable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Base colors */
+:root {
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+  --color-gray-950: #030712;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-green-500: #10ca91;
+}
+
+/* Semantic tokens - LIGHT MODE (default) */
+:root {
+  /* Backgrounds */
+  --bg-color-primary: var(--color-white);
+  --bg-color-secondary: var(--color-gray-50);
+  --bg-color-images: var(--color-gray-100);
+  --bg-color-pill: var(--color-gray-200);
+
+  /* Text */
+  --text-color-primary: var(--color-gray-600);
+  --text-color-title: var(--color-gray-900);
+  --text-color-date: var(--color-gray-700);
+
+  /* Borders */
+
+  /* Brand */
+  --brand-color: var(--color-green-500);
+
+  /* Shadows */
+  --shadow-color-photo: var(--color-gray-200);
+}
+
+:root {
+  /* Typography */
+  --section-padding: 80px 0;
+}
+
+/* content spacing */
+.flow > * + * {
+  margin-top: var(--flow-space, 8px);
+}
+
+.flow-16 {
+  --flow-space: 16px;
+}
+.flow-24 {
+  --flow-space: 24px;
+}
+.flow-48 {
+  --flow-space: 48px;
+}
+
+/*1 base styles*/
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-color-title);
+}
+h1 {
+  line-height: 72px;
+  font-size: 60px;
+}
+h2 {
+  line-height: 40px;
+  font-size: 32px;
+}
+
+p {
+  color: var(--text-color-primary);
+  margin-bottom: 0;
+  line-height: 24px;
+  font-size: 16px;
+}
+
+.bg-primary {
+  background-color: var(--bg-color-primary);
+}
+
+.bg-secondary {
+  background-color: var(--bg-color-secondary);
+}
+
+/* body */
+
+html,
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.section {
+  padding: var(--section-padding);
+}
+.section__head {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-color-primary);
+  background-color: var(--bg-color-pill);
+  padding: 4px 20px;
+  border-radius: 12px;
+}
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+a {
+  color: inherit;
+}
+.btn,
+.nav-link {
+  display: inline-block;
+}
+
+/* header */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  height: 68px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  gap: 24px;
+}
+
+.logo-text {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: bold;
+  color: var(--text-color-title);
+}
+
+.header-nav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  color: var(--text-color-primary);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-link {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--text-color-title);
+}
+header a {
+  text-decoration: none;
+}
+
+.header-divider {
+  width: 1px;
+  height: 24px;
+  background: var(--color-gray-200);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.change-theme-btn {
+  padding: 6px 6px;
+}
+
+.change-theme-btn:hover {
+  background-color: var(--color-gray-100);
+}
+
+.change-theme-btn:active {
+  background-color: var(--color-gray-200);
+}
+
+.download-btn {
+  padding: 6px 16px;
+  background-color: var(--color-gray-900);
+  color: var(--color-gray-50);
+  border-radius: 8px;
+}
+
+.download-btn:hover {
+  background-color: var(--color-gray-700);
+}
+.download-btn:active {
+  background-color: var(--color-gray-800);
+}
+
+/* hero-section */
+.hero-inner {
+  display: flex;
+  gap: 48px;
+}
+
+.hero-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 760px;
+}
+
+.hero-title {
+  font-size: 60px;
+  line-height: 72px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.hero-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-photo {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.hero-photo {
+  display: block;
+  width: 280px;
+  height: 320px;
+}
+
+@media (max-width: 600px) {
+  .hero-photo {
+    width: 240px;
+    height: 280px;
+  }
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* about-section */
+
+.about-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.about-inner {
+  display: flex;
+  gap: 48px;
+}
+
+.about-photo {
+  display: block;
+  width: 400px;
+  height: 480px;
+}
+
+@media (max-width: 600px) {
+  .about-photo {
+    width: 280px;
+    height: 360px;
+  }
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 684px;
+}
+
+/* Skills-section */
+
+/* Experience-section */
+
+/* work-section */
+
+/* testimonials-section */
+
+/* contact-section */
+
+.contact-inner {
+  text-align: center;
+}
+
+.contact-description {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.address-link {
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  color: var(--text-color-title);
+  text-decoration: none;
+}
+
+.contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* footer */
+.footer {
+  padding: 24px 0;
+}
+.footer-inner {
+  display: flex;
+  justify-content: center;
+}
